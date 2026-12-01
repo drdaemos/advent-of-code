@@ -16,6 +16,10 @@ path="2022/main.rs"
 name="2023"
 path="2023/main.rs"
 
+[[bin]]
+name="2026"
+path="2026/main.rs"
+
 [dependencies]
 strum = "0.24"
 strum_macros = "0.24"
